@@ -1,12 +1,12 @@
 # The Tenfold Circuit
 ## ~~It's like The Eightfold Path, but it goes up to 10.  That's two folder.~~
 ## A real-time, 10-lead continuity visualizer
-![Testing a DP3T rotary switch that doesn't behave quite like you'd expect](assets/Tenfold rotary.gif)
+![Testing a DP3T rotary switch that doesn't behave quite like you'd expect](assets/Tenfold%20rotary.gif)
 
 Ever stared at an unmarked, sealed multi-position rotary switch or a mystery wire harness, dreading the tedious game of multimeter continuity-probe roulette?
 The Tenfold Circuit solves that. Clip up to 10 test leads onto your mystery component, and the screen draws a live schematic of how the pins are connected—including diode symbols if current only flows one way. Flip a switch, and watch the connections update in real time.
 
-![A SPDT alternate action pushbutton with LED illumination](assets/Tenfold illum push.gif)
+![A SPDT alternate action pushbutton with LED illumination](assets/Tenfold%20illum%20push.gif)
 
 The terminals can be freely dragged around the screen, perhaps to match the physical layout of the device being tested.  If more than two terminals are connected together, a minimal spanning tree algorithm is used to simplify the display - for example, shorting all ten leads together produces 9 short lines, rather than a complete mesh (mess?) of 45 lines.  Tapping on a diode symbol applies limited current to those two terminals, illuminating it if it's actually a LED.
 
@@ -24,7 +24,7 @@ The only thing I specifically bought for this project was a set of ten color-cod
 The Arduino code, and the OpenSCAD code to generate the 3D-printable enclosure, was entirely written by Google Search AI Mode.  All I did was tweak some parameters - because that's all I needed to do:  the AI wrote more functional code than I would have bothered with.  In particular, the minimal spanning tree algorithm for display simplification was entirely the AI's idea.
 
 ## So you want to build one anyway
-![A SPDT alternate action pushbutton with LED illumination](assets/Tenfold inside.JPG)
+![Inside of 3D printed enclosure - Gameduino, Arduino, 10 resistors, 10 binding posts](assets/Tenfold%20inside.JPG)
 
 I didn't bother drawing a schematic, because there's nothing to this project - a Gameduino display, stacked on an Arduino, with ten test leads connected to arbitrary GPIO pins (avoiding the few used by the display), with series resistors for protection.  (150-500Ω will work.  The pins you used are specified in an array at the top of the sketch.)
 
